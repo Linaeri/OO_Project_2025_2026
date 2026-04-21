@@ -1,0 +1,22 @@
+/*
+    launch.json
+    tells vscode how to run Main.java
+*/
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Cinema Project",
+            "request": "launch",
+            "mainClass": "Main",
+            "classPaths": [
+                "${workspaceFolder}/src",
+                "${workspaceFolder}/lib/mysql-connector-j-9.6.0.jar"
+            ],
+            "sourcePaths": [
+                "${workspaceFolder}/src"
+            ]
+        }
+    ]
+}

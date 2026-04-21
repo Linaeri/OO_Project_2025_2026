@@ -1,0 +1,15 @@
+{
+
+    // Specify the workspace for the folder structure.
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar" 
+        // Finds all .jar files within the project folder, including within subfolders 
+        // This allows the JDBC .jar to be located when referenced
+  
+    ],
+    
+    "java.project.sourcePaths": [
+        "src"
+        // tells vscode that src is the root
+    ]
+}

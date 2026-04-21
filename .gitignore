@@ -1,0 +1,15 @@
+# compiled class files
+*.class
+
+# built jar
+CinemaBookingSystem.jar
+
+# temp folder from run.bat build process
+jar_temp/
+
+# runtime log
+error_log.txt
+src/error_log.txt
+
+# IntelliJ workspace file (personal IDE state, not needed)
+.idea/workspace.xml
